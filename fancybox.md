@@ -1,5 +1,6 @@
-<code>
-<script src="http://cdn.bootcss.com/jquery-infinitescroll/2.0b2.120520/jquery.infinitescroll.js"></script>
+```
+
+ <script src="http://cdn.bootcss.com/jquery-infinitescroll/2.0b2.120520/jquery.infinitescroll.js"></script>
 $('#content').infinitescroll({
 					    navSelector  : "div.navigation",            
 					    nextSelector : "div.navigation a:last",    
@@ -66,4 +67,4 @@ $('#content').infinitescroll({
 </div>
 
 
-</code>
+```
