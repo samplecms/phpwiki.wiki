@@ -1,5 +1,5 @@
-<code>
- $( ".date" ).datetimepicker({
+
+                 $( ".date" ).datetimepicker({
 	            	onSelect: function(dateText, inst) {
 	            		var arr = dateText.split(" ");
 	            		var day = new Date(Date.parse(arr[0]));
@@ -19,4 +19,3 @@
 	            	timeText:'时间',
 	            	timeOnlyTitle:'选择时间'
 	            });/*日历*/
-</code>
