@@ -1,4 +1,6 @@
-   /*
+   <?php
+
+    /*
     * 由图好快提供。
     */
     class tuhaokuai{
