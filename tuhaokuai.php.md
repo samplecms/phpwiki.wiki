@@ -4,7 +4,7 @@
     * 由图好快提供。
     */
     class tuhaokuai{
-    	static $host = "http://s1.tuhaokuai.com/139.196.222.103";
+    	static $host = "http://s1.tuhaokuai.com/www.img.com";
     	static function image($content,$tag = 'src'){ 
             $preg = "/<\s*img\s+[^>]*?$tag\s*=\s*(\'|\")(.*?)\\1[^>]*?\/?\s*>/i";
             preg_match_all($preg,$content,$out);
